@@ -1,146 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Bhavatarini S | Portfolio</title>
-
-    <link rel="stylesheet" href="./style.css">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <!-- Header -->
-    <header>
-        <nav>
-            <h2>Bhavatarini.</h2>
+    <div class="container">
+        <h1>My To-Do List</h1>
+        <p class="subtitle">Organize your day, one task at a time.</p>
 
-            <ul>
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#contact">Contact</a></li>
-</ul>
-        </nav>
-    </header>
+        <form id="form">
+            <input type="text" id="text" placeholder="Enter your task...">
+            <button type="submit">Add Task</button>
+        </form>
 
-    <!-- Main Content -->
-    <main>
+        <div class="task-info">
+            <span>My Tasks</span>
+            <span id="count">0 tasks remaining</span>
+        </div>
 
-        <!-- About Section -->
-        <section id="about">
-            <h1>Hello, I'm Bhavatarini S.</h1>
+        <ul id="list"></ul>
+    </div>
 
-            <h2>Aspiring Software Developer</h2>
-
-            <p>
-                I'm a third-year Electronics and Communication
-                Engineering student interested in software development.
-                I enjoy learning new technologies and building
-                creative solutions.
-            </p>
-        </section>
-
-        <!-- Skills Section -->
-        <section id="skills">
-            <h2>Technical Skills</h2>
-
-            <div class="skill-container">
-                <div>Java</div>
-                <div>Python</div>
-                <div>HTML5</div>
-                <div>CSS3</div>
-                <div>Responsive Web Design</div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects">
-            <h2>My Projects</h2>
-
-            <article>
-                <h3>AccessGo TN</h3>
-                <p>
-                    An accessible public transport tracking
-                    platform for differently-abled commuters.
-                </p>
-            </article>
-
-            <article>
-                <h3>Non-Invasive Hemoglobin Monitoring System</h3>
-                <p>
-                    An electronics-based project focused on
-                    non-invasive hemoglobin monitoring.
-                </p>
-            </article>
-        </section>
-
-        <!-- Education Section -->
-        <section id="education">
-            <h2>Education</h2>
-
-            <h3>B.E. Electronics and Communication Engineering</h3>
-            <p>Nandha College of Technology, Erode</p>
-            <p>CGPA: 8.23</p>
-        </section>
-
-        <section id="internship">
-    <h2>Internship Experience</h2>
-    <article>
-        <h3>Embedded Systems Intern</h3>
-        <p>Chip Crafts, Coimbatore</p>
-        <p>Gained practical exposure to embedded systems
-        and electronics-based applications.</p>
-    </article>
-</section>
-
-<section id="activities">
-    <h2>Activities & Achievements</h2>
-
-    <article>
-        <h3>Hackathon</h3>
-        <p>Participated in hackathon events and explored innovative solutions.</p>
-    </article>
-
-    <article>
-        <h3>Ideathon</h3>
-        <p>Presented creative ideas and problem-solving concepts.</p>
-    </article>
-
-    <article>
-        <h3>Paper Presentation</h3>
-        <p>Participated in technical paper presentation events.</p>
-    </article>
-</section>
-
-        <!-- Contact Section -->
-        <section id="contact">
-            <h2>Get In Touch</h2>
-
-            <p>
-  Email:
-  <a href="mailto:bhavatariniselvaraju@gmail.com">
-    bhavatariniselvaraju@gmail.com
-  </a>
-</p>
-
-            <a href="https://github.com/bhavatariniselvaraju">
-                GitHub
-            </a>
-
-            <a href="https://linkedin.com/in/bhavatarini-s-316543407">
-                LinkedIn
-            </a>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 Bhavatarini S. All Rights Reserved.</p>
-    </footer>
-
+    <script src="script.js"></script>
 </body>
 </html>
